@@ -271,8 +271,32 @@
       "name": "oxl",
       "source": "oxidean/oxl",
       "tag_pattern": "v*",
-      "default": "0.36.0",
+      "default": "0.36.1",
       "versions": [
+        {
+          "version": "0.36.1",
+          "tag": "v0.36.1",
+          "url": "https://github.com/oxidean/oxl/releases/download/v0.36.1/docs-0.36.1.tar.gz",
+          "sha256": "167eb87a0bf17c84915602ec4ad556bbb52efcea23ba9b07886eb4c4cc789a40",
+          "pages": [
+            {
+              "label": "oxl",
+              "link": "/"
+            },
+            {
+              "label": "Install",
+              "link": "/install/"
+            },
+            {
+              "label": "Getting started",
+              "link": "/getting-started/"
+            },
+            {
+              "label": "Language",
+              "link": "/language/"
+            }
+          ]
+        },
         {
           "version": "0.36.0",
           "tag": "v0.36.0",
@@ -350,30 +374,6 @@
           "tag": "v0.35.1",
           "url": "https://github.com/oxidean/oxl/releases/download/v0.35.1/docs-0.35.1.tar.gz",
           "sha256": "7ab866c6cdd0c1fece25940b0d974bc60eaf092a5bf69be50e6d7e163f172f35",
-          "pages": [
-            {
-              "label": "oxl",
-              "link": "/"
-            },
-            {
-              "label": "Install",
-              "link": "/install/"
-            },
-            {
-              "label": "Getting started",
-              "link": "/getting-started/"
-            },
-            {
-              "label": "Language",
-              "link": "/language/"
-            }
-          ]
-        },
-        {
-          "version": "0.35.0",
-          "tag": "v0.35.0",
-          "url": "https://github.com/oxidean/oxl/releases/download/v0.35.0/docs-0.35.0.tar.gz",
-          "sha256": "132fd9ebb0a98c144771a032555a82e0647b666643fdcddef26643b734325e6c",
           "pages": [
             {
               "label": "oxl",
