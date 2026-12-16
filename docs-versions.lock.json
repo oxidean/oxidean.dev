@@ -271,8 +271,36 @@
       "name": "oxl",
       "source": "oxidean/oxl",
       "tag_pattern": "v*",
-      "default": "0.39.1",
+      "default": "0.39.2",
       "versions": [
+        {
+          "version": "0.39.2",
+          "tag": "v0.39.2",
+          "url": "https://github.com/oxidean/oxl/releases/download/v0.39.2/docs-0.39.2.tar.gz",
+          "sha256": "0b272558388e2d5372e6f008f8e61f55eb8ddb57ac1ab23c69f9ebee9b65c337",
+          "pages": [
+            {
+              "label": "oxl",
+              "link": "/"
+            },
+            {
+              "label": "Install",
+              "link": "/install/"
+            },
+            {
+              "label": "Getting started",
+              "link": "/getting-started/"
+            },
+            {
+              "label": "Language",
+              "link": "/language/"
+            },
+            {
+              "label": "Performance",
+              "link": "/performance/"
+            }
+          ]
+        },
         {
           "version": "0.39.1",
           "tag": "v0.39.1",
@@ -362,34 +390,6 @@
           "tag": "v0.38.1",
           "url": "https://github.com/oxidean/oxl/releases/download/v0.38.1/docs-0.38.1.tar.gz",
           "sha256": "1eaa997b25e9e6ca055fb4864335d721724858dfffdbb5ffdb93903c1b8b29c3",
-          "pages": [
-            {
-              "label": "oxl",
-              "link": "/"
-            },
-            {
-              "label": "Install",
-              "link": "/install/"
-            },
-            {
-              "label": "Getting started",
-              "link": "/getting-started/"
-            },
-            {
-              "label": "Language",
-              "link": "/language/"
-            },
-            {
-              "label": "Performance",
-              "link": "/performance/"
-            }
-          ]
-        },
-        {
-          "version": "0.38.0",
-          "tag": "v0.38.0",
-          "url": "https://github.com/oxidean/oxl/releases/download/v0.38.0/docs-0.38.0.tar.gz",
-          "sha256": "d0c99599f8d6edbbe32b7a57fc93c2ced84a70a0a55b2711465b7ea38023f866",
           "pages": [
             {
               "label": "oxl",
