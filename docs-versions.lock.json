@@ -271,8 +271,36 @@
       "name": "oxl",
       "source": "oxidean/oxl",
       "tag_pattern": "v*",
-      "default": "0.38.2",
+      "default": "0.39.0",
       "versions": [
+        {
+          "version": "0.39.0",
+          "tag": "v0.39.0",
+          "url": "https://github.com/oxidean/oxl/releases/download/v0.39.0/docs-0.39.0.tar.gz",
+          "sha256": "e86bd2e7ba2d92b1cfa9c271a8b70951e423f129d2bd383990619808c2724fbc",
+          "pages": [
+            {
+              "label": "oxl",
+              "link": "/"
+            },
+            {
+              "label": "Install",
+              "link": "/install/"
+            },
+            {
+              "label": "Getting started",
+              "link": "/getting-started/"
+            },
+            {
+              "label": "Language",
+              "link": "/language/"
+            },
+            {
+              "label": "Performance",
+              "link": "/performance/"
+            }
+          ]
+        },
         {
           "version": "0.38.2",
           "tag": "v0.38.2",
@@ -362,30 +390,6 @@
           "tag": "v0.37.1",
           "url": "https://github.com/oxidean/oxl/releases/download/v0.37.1/docs-0.37.1.tar.gz",
           "sha256": "777ff3d1ddb9dc2d368356d5b04d80bf633441cd947bb99fa8fe43cf72c9a899",
-          "pages": [
-            {
-              "label": "oxl",
-              "link": "/"
-            },
-            {
-              "label": "Install",
-              "link": "/install/"
-            },
-            {
-              "label": "Getting started",
-              "link": "/getting-started/"
-            },
-            {
-              "label": "Language",
-              "link": "/language/"
-            }
-          ]
-        },
-        {
-          "version": "0.37.0",
-          "tag": "v0.37.0",
-          "url": "https://github.com/oxidean/oxl/releases/download/v0.37.0/docs-0.37.0.tar.gz",
-          "sha256": "d6a6a7010649143fbcc0e66a97556359e67c43a1da759e2a53e74b2f9a22d684",
           "pages": [
             {
               "label": "oxl",
