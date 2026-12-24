@@ -36,6 +36,9 @@ const KEEP = 5;
 // are retained by the keep-pinned guard below.
 const PER_PAGE = 100;
 const MAX_PAGES = 30;
+const RELEASES_JQ =
+  "[.[] | {tag_name,draft,prerelease,assets:[.assets[] | {name,browser_download_url}]}]";
+const GH_API_MAX_BUFFER = 16 * 1024 * 1024;
 const root = join(import.meta.dirname, "..");
 const lockPath = join(root, "docs-versions.lock.json");
 const dryRun = process.argv.includes("--dry-run");
@@ -84,13 +87,28 @@ function listReleases(repo: string): Release[] {
     try {
       const out = execFileSync(
         "gh",
-        ["api", `repos/${repo}/releases?per_page=${PER_PAGE}&page=${page}`],
-        { encoding: "utf8", stdio: ["pipe", "pipe", "pipe"] },
+        [
+          "api",
+          "--jq",
+          RELEASES_JQ,
+          `repos/${repo}/releases?per_page=${PER_PAGE}&page=${page}`,
+        ],
+        {
+          encoding: "utf8",
+          stdio: ["pipe", "pipe", "pipe"],
+          maxBuffer: GH_API_MAX_BUFFER,
+        },
       );
       batch = JSON.parse(out) as Release[];
     } catch (err) {
+      const stderr =
+        err && typeof err === "object" && "stderr" in err
+          ? String(err.stderr).split("\n")[0]
+          : "";
       const msg = err instanceof Error ? err.message : String(err);
-      throw new Error(`gh api failed for ${repo} (page ${page}): ${msg}`);
+      throw new Error(
+        `gh api failed for ${repo} (page ${page}): ${stderr || msg}`,
+      );
     }
     releases.push(...batch);
     if (batch.length < PER_PAGE) {
