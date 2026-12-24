@@ -101,8 +101,14 @@ function listReleases(repo: string): Release[] {
       );
       batch = JSON.parse(out) as Release[];
     } catch (err) {
+      const stderr =
+        err && typeof err === "object" && "stderr" in err
+          ? String(err.stderr).split("\n")[0]
+          : "";
       const msg = err instanceof Error ? err.message : String(err);
-      throw new Error(`gh api failed for ${repo} (page ${page}): ${msg}`);
+      throw new Error(
+        `gh api failed for ${repo} (page ${page}): ${stderr || msg}`,
+      );
     }
     releases.push(...batch);
     if (batch.length < PER_PAGE) {
