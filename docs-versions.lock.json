@@ -103,8 +103,40 @@
       "name": "Ox-Agent",
       "source": "oxidean/Ox-Agent",
       "tag_pattern": "v*",
-      "default": "0.1.43",
+      "default": "0.1.44",
       "versions": [
+        {
+          "version": "0.1.44",
+          "tag": "v0.1.44",
+          "url": "https://github.com/oxidean/Ox-Agent/releases/download/v0.1.44/docs-0.1.44.tar.gz",
+          "sha256": "85526c235ad4b2fdc2c23c78c3abbf4ae123253a3be8599c378d4b3420789f1b",
+          "pages": [
+            {
+              "label": "Ox-Agent",
+              "link": "/"
+            },
+            {
+              "label": "Install",
+              "link": "/install/"
+            },
+            {
+              "label": "Quickstart",
+              "link": "/quickstart/"
+            },
+            {
+              "label": "Using skills",
+              "link": "/using-skills/"
+            },
+            {
+              "label": "CLI",
+              "link": "/cli/"
+            },
+            {
+              "label": "Architecture",
+              "link": "/architecture/"
+            }
+          ]
+        },
         {
           "version": "0.1.43",
           "tag": "v0.1.43",
@@ -206,38 +238,6 @@
           "tag": "v0.1.40",
           "url": "https://github.com/oxidean/Ox-Agent/releases/download/v0.1.40/docs-0.1.40.tar.gz",
           "sha256": "3fcf30abe9f39b51b8e325745d994312c363fe9a6b8634f78c5912f763b28329",
-          "pages": [
-            {
-              "label": "Ox-Agent",
-              "link": "/"
-            },
-            {
-              "label": "Install",
-              "link": "/install/"
-            },
-            {
-              "label": "Quickstart",
-              "link": "/quickstart/"
-            },
-            {
-              "label": "Using skills",
-              "link": "/using-skills/"
-            },
-            {
-              "label": "CLI",
-              "link": "/cli/"
-            },
-            {
-              "label": "Architecture",
-              "link": "/architecture/"
-            }
-          ]
-        },
-        {
-          "version": "0.1.39",
-          "tag": "v0.1.39",
-          "url": "https://github.com/oxidean/Ox-Agent/releases/download/v0.1.39/docs-0.1.39.tar.gz",
-          "sha256": "1d80d4eb8a884ddaf5626bf82d06a1dc320e3393155b623fdc158ae0f6035918",
           "pages": [
             {
               "label": "Ox-Agent",
